@@ -70,6 +70,16 @@ pre             { line-height: 1.45; padding: 0;;
                   overflow-x: auto;}
 code, tt        { background: #eee; }
 
+pre:has(code.language-console){ background: black;
+                                border: 1px solid black;
+                                border-left: 3px solid #6AD044; }
+
+code.language-console {
+    color: #eee;
+    background: black;
+}
+
+
 /* tables */
 table           { border: 1px solid #ddd; border-collapse: collapse;
                   background: #fafafa; }

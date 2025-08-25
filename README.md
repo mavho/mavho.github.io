@@ -8,3 +8,9 @@ Some Markdown References
 
 - entities JSON list https://html.spec.whatwg.org/entities.json
     - this can be used by doing something like $Del;
+
+There's a special styling for `console` that formats the code blocks like a console.
+
+```console
+mav@sgvmcloud$ hello
+```
