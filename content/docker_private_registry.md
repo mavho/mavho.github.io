@@ -2,6 +2,7 @@
 date: 08/22/2025
 title: Setting up Internal Docker Registries
 blurb: Learn how to set up Private docker registries for internal lab use
+tags: infra
 ---
 Registries are a way to save and share Docker images with other users. The defacto way to save these registries is through Docker Hub, where you can save and share registries with the public. However  are also other container registries such as Aamazon Elastic Container Registry, Google Container Registry, and more. All of these options host open source and public images, and even allow for private registries. Unfortunately these private registries can be limited, and there's a use case to have a private registry running on an internal network to save and share Docker images.
 

@@ -2,6 +2,7 @@
 date: 09/13/2025
 title: Fix 404 Error on Github Pages After Configuring Domain
 blurb: Detail of a weird error I encountered configuring a hostname for this blog
+tags: infra
 ---
 
 # TLDR

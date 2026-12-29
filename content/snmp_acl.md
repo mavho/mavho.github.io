@@ -2,6 +2,7 @@
 date: 07/15/2025
 title: Securing SNMP with VACM (View Access Control Models)
 blurb: Further secure SNMP devices by setting VACM for both 2c and version 3.
+tags: infra
 ---
 
 Net-SNMP allows SNMP agents to configure View Access Control Models (VACM) to restrict what MIB's/OID's can read, set, or notify - effectively setting access control for users. Agents that don't specify these views are vulnerable to leaking critical information about their system - especially on version 2c or below. Additionally views can help with protecting what OID's/MIB's can be written to or notified (TRAP) to, preventing misconfigurations or development mistakes. 

@@ -129,9 +129,11 @@ div.pagination strong   { font-weight: normal; font-style: italic; }
 
 /* tags */
 p.tags          { text-align: right; margin-top: 35px; }
-ul.tagcloud     { font-size: 16px; margin: 36px 0; padding: 0;
-                  list-style: none; line-height: 1.45; text-align: justify }
-ul.tagcloud li  { margin: 0; padding: 0 10px; display: inline; }
+ul.tagcloud { font-size: 16px; margin: 36px 0; padding: 0; gap: 8px;
+              list-style: none; line-height: 1.45; display: flex;
+              flex-wrap: wrap; }
+ul.tagcloud li  { list-style: none; padding: 2px 12px; background: #f4f4f5;
+                  border: 1px solid #d4d4d8; border-radius: 999px; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08) }
 
 /* latex math */
 span.math img   { margin-bottom: -7px; }

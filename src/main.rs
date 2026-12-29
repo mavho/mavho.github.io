@@ -183,7 +183,7 @@ fn write_index(
     let body = blog_entries
         .iter()
         // .enumerate()
-        .map(| b| {
+        .map(|b| {
             let file = b.html_file.trim_start_matches(output_dir).to_string();
             let default_title = file.trim_start_matches("/").trim_end_matches(".html").to_owned();
             let title = b.md_metadata
@@ -203,6 +203,19 @@ fn write_index(
                 .and_then(|metadata| metadata.get("date"))
                 .unwrap_or(default_date);
 
+            let tag_str:String = b.md_metadata
+                .as_ref()
+                .and_then(|metadata| metadata.get("tags"))
+                .map(|tags| {
+                    tags.split(',')
+                        .map(str::trim)
+                        .filter(|tag| !tag.is_empty())
+                        .map(|tag| format!("<li>{}</li>", tag))
+                        .collect::<String>()
+
+                })
+                .unwrap_or_default();
+
             format!(
                 r#"
                     <div class="entry-overview">
@@ -210,13 +223,15 @@ fn write_index(
                         <div class="detail">
                         <h1><a href="/blog{}">{}</a></h1>
                         <p>{}</p>
+                        <ul class="tagcloud">{}</ul>
                         </div>
                     </div
                 "#,
                 date_str,
                 file,
                 title,
-                blurb
+                blurb,
+                tag_str
             )
         })
         .collect::<Vec<String>>()

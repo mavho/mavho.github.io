@@ -2,6 +2,7 @@
 date: 06/27/2026
 title: Helpful Makefile tips for Monorepos 
 blurb: A description of .PHONY and Sentinel files.
+tags: coding
 ---
 
 Recently for managing some of my projects, I opted to use a Monorepo setup because - hey why not? For smaller projects I definitely prefer this, especially when the backend serves some type of static content to the user, and the API isn't super bloated. It's also a nice warm fuzzy feeling having everything operate in one repository.
